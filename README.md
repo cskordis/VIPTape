@@ -27,7 +27,9 @@ Version 5b Deletion of files when highlighted and No button pressed for > 1.2 se
 
 Version 5c Correct saving of last protocol to SD card.
 
-Version 5d Update messaging to include filename.      
+Version 5d Update messaging to include filename.
+
+Version 5e Update messaging when processing special files that need to be converted before transferring.
 
 ## Summary of prototols:
 COMX35
